@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/double-star-abelian-cayley-hosts). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # Exact Abelian Cayley Hosts of Double Stars (`arXiv:2611.38607`)
 
 Complete analytic resolution of **Problem 1** of Rigobert Fokam Souop and Laurent Bitjoka, *Minimum abelian Cayley hosts: complete multipartite graphs, double stars, and a lower bound for the tree problem of Babai and Sós* ([arXiv:2611.38607](https://arxiv.org/abs/2611.38607), November 2026).
